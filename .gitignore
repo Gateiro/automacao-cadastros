@@ -1,0 +1,13 @@
+# Arquivos de ambiente
+.env
+
+# Arquivos de dados sensíveis
+dados.xlsx
+
+# Diretórios de cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos de IDEs
+.vscode/
+.idea/
